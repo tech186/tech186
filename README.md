@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**tech186/tech186** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# tech186
 
-Here are some ideas to get you started:
+**Developer tools · AI workflows · Web development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building practical software with TypeScript and Node.js.
+
+</div>
+
+---
+
+## About me
+
+- Interested in developer tooling and AI-assisted coding workflows.
+- Building CLI tools with a focus on repeatable builds and clear documentation.
+- Learning through open-source projects, testing, and iteration.
+
+## Current project
+
+### AgentSync
+
+A CLI for keeping AI coding-agent instructions in sync across a repository.
+
+- Maintain shared rules in a single directory.
+- Generate instructions for Codex, Claude Code, Cursor, Copilot, Windsurf, and Gemini.
+- Check generated files for drift and estimate instruction token usage.
+
+**Status:** In development. Public release planned.
+
+## Tools and interests
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## Current focus
+
+- Reliable command-line interfaces
+- Automated tests and repeatable builds
+- Contributor-friendly documentation
+
+---
+
+Find my projects and updates on this profile.
