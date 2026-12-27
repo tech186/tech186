@@ -18,7 +18,7 @@ Building practical software with TypeScript and Node.js.
 
 ## Current project
 
-### AgentSync
+### [AgentSync](https://github.com/tech186/agentsync)
 
 A CLI for keeping AI coding-agent instructions in sync across a repository.
 
@@ -26,7 +26,7 @@ A CLI for keeping AI coding-agent instructions in sync across a repository.
 - Generate instructions for Codex, Claude Code, Cursor, Copilot, Windsurf, and Gemini.
 - Check generated files for drift and estimate instruction token usage.
 
-**Status:** In development. Public release planned.
+**Status:** Public source release available.
 
 ## Tools and interests
 
